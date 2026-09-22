@@ -249,7 +249,7 @@ for r in $(rclone listremotes); do
     fi
 
     printf '%s:%s %s %s\n' "$(eval "$date")" "$cmd" "${r%:}:" "$@" | tee -a "$logfile"
-    $cmd "${r%:}:" "$@" 2>&1 | tee -a "$logfile" >&2
+    $cmd "${r%:}:" 2>&1 | tee -a "$logfile" >&2
 done
 
 [ -n "$remote" ] && [ -z "$found" ] &&
