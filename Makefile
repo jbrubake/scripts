@@ -10,15 +10,15 @@ built_scripts    := emojify
 
 all: $(BINS) $(readme) $(built_scripts)
 
-clean:
+clean: # Remove generated, untracked files
 	$(RM) $(BINS)
-	$(RM) $(readme)
+	$(RM) $(emoji_shortcodes)
 
-distclean: clean
+maintainer-clean: clean # Remove tracked files that can be rebuilt
 	$(RM) $(emojify_tmpl)
 	$(RM) $(emoji_db)
-	$(RM) $(emoji_shortcodes)
 	$(RM) emojify
+	$(RM) $(readme)
 
 install: all
 	./install.sh -Vf
