@@ -53,7 +53,7 @@ A collection of scripts that I wrote or modified from someone else
 - [hide](https://github.com/jbrubake/scripts/blob/master/hide) - rename <file> to .<file>
 - [hostdiscovery](https://github.com/jbrubake/scripts/blob/master/hostdiscovery) - get hardware, software, network, user, etc info from a host
 - [import-key](https://github.com/jbrubake/scripts/blob/master/import-key) - export and import gpg keys
-- [launchterm](https://github.com/jbrubake/scripts/blob/master/launchterm) - load a tmuxp session in a tabbed(1) terminal
+- [launchterm](https://github.com/jbrubake/scripts/blob/master/launchterm) - start a terminal (and optional command) with tabbed(1)
 - [license](https://github.com/jbrubake/scripts/blob/master/license) - print various open source licenses
 - [linkpath](https://github.com/jbrubake/scripts/blob/master/linkpath) - print the absolute path of the target of a symbolic link
 - [logoutmsg](https://github.com/jbrubake/scripts/blob/master/logoutmsg) - presents a dialog box to verify that you really want to logout of X
@@ -83,7 +83,6 @@ A collection of scripts that I wrote or modified from someone else
 - [portscan](https://github.com/jbrubake/scripts/blob/master/portscan) - hasty portscan script when nmap is not available
 - [portscan.devtcp](https://github.com/jbrubake/scripts/blob/master/portscan.devtcp) - quick and dirty /dev/tcp portscan
 - [ppeek](https://github.com/jbrubake/scripts/blob/master/ppeek) - send stdin to stdout and stderr
-- [pretty_make](https://github.com/jbrubake/scripts/blob/master/pretty_make) - make beautifier
 - [prpages](https://github.com/jbrubake/scripts/blob/master/prpages) - compute number of pages that pr will print
 - [raxfr](https://github.com/jbrubake/scripts/blob/master/raxfr) - perform a reverse zone transfer
 - [relpath](https://github.com/jbrubake/scripts/blob/master/relpath) - print the relative path from <src> to <tgt>
@@ -100,6 +99,7 @@ A collection of scripts that I wrote or modified from someone else
 - [steam-run](https://github.com/jbrubake/scripts/blob/master/steam-run) - Run steam games from the command line
 - [timer](https://github.com/jbrubake/scripts/blob/master/timer) - A simple command-line timer
 - [tmux-popup](https://github.com/jbrubake/scripts/blob/master/tmux-popup) - run a command in a tmux popup
+- [tmux-single](https://github.com/jbrubake/scripts/blob/master/tmux-single) - start tmux only if session is not attached elsewhere, otherwise spawn $SHELL
 - [todo.sh](https://github.com/jbrubake/scripts/blob/master/todo.sh) - Add per-directory todo list support to todo.sh
 - [truecolor](https://github.com/jbrubake/scripts/blob/master/truecolor) - test terminal true color capability
 - [trunc](https://github.com/jbrubake/scripts/blob/master/trunc) - truncate files
