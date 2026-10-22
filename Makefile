@@ -6,7 +6,8 @@ readme := README.md
 emojify_tmpl     := emojify.tmpl
 emoji_db         := emoji.db
 emoji_shortcodes := emoji.short
-built_scripts    := emojify
+git_replay_tmpl  := git-replay.tmpl
+built_scripts    := emojify git-replay
 
 all: $(BINS) $(readme) $(built_scripts)
 
@@ -17,7 +18,8 @@ clean: # Remove generated, untracked files
 maintainer-clean: clean # Remove tracked files that can be rebuilt
 	$(RM) $(emojify_tmpl)
 	$(RM) $(emoji_db)
-	$(RM) emojify
+	$(RM) $(git_replay_tmpl)
+	$(RM) $(built_scripts)
 	$(RM) $(readme)
 
 install: all
@@ -68,3 +70,11 @@ $(emoji_shortcodes): $(emoji_db)
 
 	echo ')' >> $@
 
+git-replay: $(git_replay_tmpl)
+	< $< > $@ sed \
+	    -e 's/Git Jump/Git Replay/' \
+	    -e 's/git-jump/git-replay/' \
+	    -e 's/jumping/moved/' \
+	    -e 's/jumped/moved/' \
+	    -e 's/Jumping/Moving/'
+	chmod +x $@
