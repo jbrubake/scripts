@@ -6,6 +6,8 @@ imports:
   emojify: ./
   image2ascii: ./
   imagick_type_gen: ./
+  git-jump: ./
+  git-jump-doc: ./
   git-toolbelt: ./
   MIMEmbellish: ./
   mini_ca: ./
@@ -153,6 +155,16 @@ rule zxpdf:
   # url: https://www.spinnaker.de/mutt/zxdvi
   move:
     zxdvi: zxpdf # abstract: View gzipped DVI, PS and PDF files (useful for Mutt .mailcap)
+
+# NOTE: It takes too long to clone the git repository
+curl module git-jump:
+  url: https://raw.githubusercontent.com/git/git/refs/heads/master/contrib/git-jump/git-jump
+  executable: git-jump # abstract: Jump to "interesting" parts of our project in your editor
+  # license: GPL-v2 ONLY [LICENSE.git-jump]
+curl module git-jump-doc:
+  url: https://raw.githubusercontent.com/git/git/refs/heads/master/contrib/git-jump/README
+  move:
+    README: README.git-jump
 
 git module git-toolbelt:
   url: https://github.com/nvie/git-toolbelt
