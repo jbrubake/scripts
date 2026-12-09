@@ -120,7 +120,7 @@ for appid in $(flatpak list --app --columns=application); do
                 grep "$appid" |
                 cut -f1 |
                 tr [:upper:] [:lower:] |
-                sed -e 's/  */-/')
+                sed -e 's/  */-/g')
 
     [ -n "$verbose" ] && printf 'Creating shim for %s => %s\n' "$appid" "$cmd"
     mkshim "$appid" "$shimdir/$cmd"
