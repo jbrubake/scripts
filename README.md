@@ -47,6 +47,7 @@ A collection of scripts that I wrote or modified from someone else
 - [flatpak-shims](https://github.com/jbrubake/scripts/blob/master/flatpak-shims) - generate shims to run flatpaks
 - [fortune-oneline](https://github.com/jbrubake/scripts/blob/master/fortune-oneline) - print a one-line fortune. Convert two-line fortunes to one-liners if possible
 - [geekcode](https://github.com/jbrubake/scripts/blob/master/geekcode) - convert a commented geekcode file into a proper geekcode
+- [get-focused-monitor](https://github.com/jbrubake/scripts/blob/master/get-focused-monitor) - display the name of the currently focused monitor
 - [gethost](https://github.com/jbrubake/scripts/blob/master/gethost) - extract hostname from an SSH config file by 'Host' entry
 - [gxpr](https://github.com/jbrubake/scripts/blob/master/gxpr) - like expr(1), but uses Google's calculator to evaluate <expression>
 - [headers](https://github.com/jbrubake/scripts/blob/master/headers) - show HTTP headers for <url>

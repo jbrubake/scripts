@@ -1,0 +1,37 @@
+#!/usr/bin/perl
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program. If not, see <http://www.gnu.org/licenses/>.
+#
+# Copyright 2026 Jeremy Brubaker <јЬruЬаkе@оrіоnаrtѕ.іо>
+#
+# abstract: display the name of the currently focused monitor
+#
+use strict;
+
+my %M;
+
+foreach (qx(xdotool getmouselocation --shell)) {
+    $M{$1} = $2 if m/^([^=]+)=(.*)$/;
+};
+
+foreach (qx(xrandr)) {
+    next unless my ($d, $w, $h, $xo, $yo) =
+        m/^(\S+) connected .*?(\d+)x(\d+)\+(\d+)\+(\d+)/;
+
+    if ($M{X} >= $xo && $M{X} < $w + $xo &&
+        $M{Y} >= $yo && $M{Y} < $h + $yo) {
+        print "$d\n";
+        last;
+    }
+}
